@@ -567,6 +567,7 @@ gunicorn main:app
 <div align="center">
 
 ⭐ If you found this project helpful, consider giving it a star on GitHub! ⭐
+ Feedback and suggestions welcome.
 
 *Built with Flask, TensorFlow and VGG16*
 
